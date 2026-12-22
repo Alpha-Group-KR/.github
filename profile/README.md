@@ -1,14 +1,11 @@
 <div align="center">
   <kbd>
-    <p align="center">
-      <img
-        src="./alpha-logo.png"
-        alt="ALPHA STUDIO"
-        height="25"
-        align="absmiddle"
-      />&nbsp;
-      <strong>ALPHA STUDIO</strong>
-    </p>
+    &nbsp;&nbsp;<img
+      src="./alpha-logo.png"
+      alt="ALPHA STUDIO"
+      height="20"
+      align="absmiddle"
+    />&nbsp;<strong>ALPHA STUDIO</strong>&nbsp;&nbsp;
   </kbd>
 <br />
 
