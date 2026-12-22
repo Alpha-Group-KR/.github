@@ -1,0 +1,20 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FF" />
+      <stop offset="55%" stop-color="#DBEAFE" />
+      <stop offset="100%" stop-color="#E0E7FF" />
+    </linearGradient>
+    <radialGradient id="glow-light" cx="85%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg-light)" stroke="#BFDBFE" stroke-width="2" />
+  <rect width="1200" height="300" rx="24" fill="url(#glow-light)" />
+  <rect x="64" y="56" width="236" height="32" rx="16" fill="#2563EB" />
+  <text x="182" y="77" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1.4">ALPHA STUDIO · KOREA</text>
+  <text x="64" y="156" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">ALPHA STUDIO</text>
+  <text x="64" y="206" fill="#334155" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="500">일상을 더 재미있게 만드는 팀 · 로블록스 커미션 &amp; ALPHA NEWS</text>
+  <text x="64" y="248" fill="#1D4ED8" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600">Roblox Commission  ·  Luau &amp; Open Cloud  ·  news.alphastudio.co.kr</text>
+</svg>
