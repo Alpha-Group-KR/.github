@@ -1,7 +1,7 @@
 <div align="center">
   <kbd>
     <img
-      src="/workspaces/.github/profile/알파 기하학 윙 엠블럼.png"
+      src="/workspaces/.github/profile/alpha-logo.png"
       alt="ALPHA STUDIO"
       height="24"
       align="absmiddle"
@@ -9,6 +9,7 @@
   </kbd>
 
   <br />
+
 
   <a href="https://alphastudio.co.kr">
     <img src="./image.png" alt="Website" height="18" align="absmiddle" />&nbsp;<strong>Website</strong>
