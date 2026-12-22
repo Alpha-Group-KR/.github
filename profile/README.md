@@ -1,14 +1,16 @@
 <div align="center">
   <kbd>
-    <img
-      src="/workspaces/.github/profile/alpha-logo.png"
-      alt="ALPHA STUDIO"
-      height="24"
-      align="absmiddle"
-    />&nbsp;<strong>ALPHA STUDIO</strong>
+    <p align="center">
+      <img
+        src="./alpha-logo.png"
+        alt="ALPHA STUDIO"
+        height="25"
+        align="absmiddle"
+      />&nbsp;
+      <strong>ALPHA STUDIO</strong>
+    </p>
   </kbd>
-
-  <br />
+<br />
 
 
   <a href="https://alphastudio.co.kr">
