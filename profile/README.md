@@ -22,9 +22,11 @@
     <img src="./discord.png" alt="Discord" height="18" align="absmiddle" />&nbsp;<strong>Discord</strong>
   </a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:contact@alphastudio.co.kr">
+  <a href="mailto:contact@alphastudio.co.kr"  title="contact@alphastudio.co.kr">
     <img src="./email.png" alt="Email" height="18" align="absmiddle" />&nbsp;<strong>Email</strong>
   </a>
+
+
 </div>
 
 <br />
