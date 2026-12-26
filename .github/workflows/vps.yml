@@ -17,15 +17,12 @@ jobs:
       group: production-${{ github.repository }}
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
           persist-credentials: false
       - shell: bash
         env:
-          HOST: ${{ secrets.VPS_HOST }}
-          PORT: ${{ secrets.VPS_PORT }}
-          LOGIN: ${{ secrets.VPS_USER }}
           KEY: ${{ secrets.VPS_SSH_KEY }}
         run: |
           set -euo pipefail
@@ -34,8 +31,12 @@ jobs:
           trap 'rm -f "$dir/key" "$dir/hosts" "$dir/release.bundle"' EXIT
           printf '%s\n' "$KEY" > "$dir/key"
           unset KEY
-          ssh-keyscan -T 10 -p "$PORT" -t ed25519 "$HOST" > "$dir/hosts" 2>/dev/null
-          ssh-keygen -lf "$dir/hosts" | grep -qF 'SHA256:asg/0+ZolrsgScRBTBZTEexpC8JVdHV4zvecWHnj8bU'
           git update-ref refs/heads/production "$GITHUB_SHA"
           git bundle create "$dir/release.bundle" refs/heads/production
-          ssh -T -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$dir/hosts" -i "$dir/key" -p "$PORT" "$LOGIN@$HOST" deploy < "$dir/release.bundle"
+          repo="${GITHUB_REPOSITORY#*/}"
+          ts=$(date +%s)
+          digest=$(sha256sum "$dir/release.bundle" | cut -d' ' -f1)
+          signature=$(printf '%s %s %s' "$repo" "$ts" "$digest" | ssh-keygen -Y sign -f "$dir/key" -n alpha-production | base64 -w0)
+          curl --fail --silent --show-error --max-time 1250 --connect-timeout 15 \
+            -H "X-Repo: $repo" -H "X-Time: $ts" -H "X-Digest: $digest" -H "X-Signature: $signature" \
+            --data-binary "@$dir/release.bundle" https://workspace.alphastudio.co.kr/_alpha/release | grep -x DEPLOY_OK
